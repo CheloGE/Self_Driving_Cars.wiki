@@ -6,3 +6,4 @@ Here we will list all repositories that are related to self-driving cars technol
 2. [Basic Computer vision algorithms to find lane lines on the road](https://github.com/CheloGE/CarND-LaneLines-P1)
 3. [Calibration of a camera using a chessboard (simple problem)](https://github.com/CheloGE/CarND-Camera-Calibration)
 4. [Perspective transform based on camera calibration in point 3](https://github.com/CheloGE/CarND-Undistort_and_transform_perspective)
+5. [Gradient using Sobel kernel to detect lane lines](https://github.com/CheloGE/CarND-Tinker_with_Sobel_operator)
