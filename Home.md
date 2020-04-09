@@ -8,4 +8,4 @@ Here we will list all repositories that are related to self-driving cars technol
 4. [Perspective transform based on camera calibration in point 3](https://github.com/CheloGE/CarND-Undistort_and_transform_perspective)
 5. [Gradient using Sobel kernel to detect lane lines](https://github.com/CheloGE/CarND-Tinker_with_Sobel_operator)
 6. [HLS color space to detect lane lines on an image](https://github.com/CheloGE/CarND-HSL_color_space_threshold)
-7. [The aim of this repo is to find lines, their shape, curvature and position in the real-world.](https://github.com/CheloGE/CarND-Finding_Lines_shape_position)
+7. [Find lines using sliding windows technique, their curvature (radius of curvature) and position in the real-world.](https://github.com/CheloGE/CarND-Finding_Lines_shape_position)
