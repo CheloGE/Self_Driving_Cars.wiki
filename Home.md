@@ -16,3 +16,5 @@ Here we will list all repositories that are related to self-driving cars technol
         * [Mini-batch Stochastic gradient descent definition](https://github.com/CheloGE/CarND-TensorFlow/blob/master/mini%20batch%20SGD%20(mnist%20DataSet).ipynb)
         * [Convolutiona Neural Network (LeNet) implementation](https://github.com/CheloGE/CarND-TensorFlow/blob/master/CNN%20implementation%20(LeNet).ipynb)
     * [German Traffic sign CNN classifier project](https://github.com/CheloGE/CarND-Traffic-Sign-Classifier-Project)
+5. Behavioral Cloning
+    * [Keras practice concepts](https://github.com/CheloGE/CarND-Keras)
