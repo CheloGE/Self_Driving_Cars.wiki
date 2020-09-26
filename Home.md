@@ -18,3 +18,6 @@ Here we will list all repositories that are related to self-driving cars technol
     * [[**Project**]German Traffic sign CNN classifier](https://github.com/CheloGE/CarND-Traffic-Sign-Classifier-Project)
 5. Behavioral Cloning
     * [Keras practice concepts](https://github.com/CheloGE/CarND-Keras)
+    * [[**Project**] End to end/Behavioral Cloning deep learning](https://github.com/CheloGE/CarND-Behavioral_Cloning-Project)
+6. Kalman Filters
+    * [[**Project**] Extended Kalman Filter Project](https://github.com/CheloGE/CarND-Extended-Kalman-Filter-Project)
